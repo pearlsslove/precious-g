@@ -48,11 +48,11 @@ integration of an assigned issue; it does not assert that the wave has been rele
 
 Request assignment from a maintainer before opening a pull request. Reference the issue in
 the PR title or description, preferably with `Closes #42`. You must be a current assignee
-on every referenced issue in the StellarHyperion organization. Local issue numbers,
-`StellarHyperion/repository#42`, full GitHub issue URLs, and GitHub's linked closing issues
+on every referenced issue in the precious-g organization. Local issue numbers,
+`precious-g/repository#42`, full GitHub issue URLs, and GitHub's linked closing issues
 are supported. References inside HTML comments and fenced examples do not count.
 Descriptions pasted entirely inside a code fence are read as PR descriptions.
-References to other pull requests or issues outside StellarHyperion do not grant eligibility.
+References to other pull requests or issues outside precious-g do not grant eligibility.
 
 The `PR assignment enforcement` action closes unauthorized PRs and PRs without a referenced
 issue. It sweeps all open PRs every five minutes and runs when an issue is assigned or
@@ -226,7 +226,7 @@ For dependency behavior and suspected malware detection, the
 [free plan for public repositories](https://socket.dev/pricing). It can identify
 known malware, suspicious install scripts, obfuscation, typosquatting, and risky
 API usage. Install it through GitHub's app installation screen and select the
-three StellarHyperion repositories. Installation is separate from these committed
+three precious-g repositories. Installation is separate from these committed
 checks and requires the organization's GitHub browser authorization. This change
 does not claim that the Socket app is already installed. Review its first alerts
 and check names before making its external check required; do not bypass existing
@@ -246,7 +246,7 @@ It merge-commits open, non-draft PRs targeting `dev` only after the current head
 CI attempt and every CI job (including `gate`) succeed, every external check/status succeeds,
 the head includes current `dev`, and GitHub reports no conflicts. Existing assignment
 exemptions and automatic closure of unauthorized contributors are preserved. A PR must still
-reference at least one real StellarHyperion issue, and its current description must satisfy
+reference at least one real precious-g issue, and its current description must satisfy
 the established template. Dependency bots retain their description-formatting exemption.
 
 Tests and description attestations provide evidence of correctness; this bot does not

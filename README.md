@@ -1,6 +1,6 @@
 # Hyperion frontend
 
-[Open Hyperion](https://stellarhyperion.vercel.app/) | [Backend](https://github.com/StellarHyperion/stellarhyperion-backend) | [Contracts and deployment evidence](https://github.com/StellarHyperion/stellarhyperion-contracts)
+[Open Hyperion](https://precious-g.vercel.app/) | [Backend](https://github.com/precious-g/precious-g-backend) | [Contracts and deployment evidence](https://github.com/precious-g/precious-g-contracts)
 
 A focused bridge interface for Stellar wallets, real quotes and verified destination payments. The app uses a compact send/receive composer, native token and destination pickers, explicit quote loading, a review before signing and recoverable transaction progress.
 
@@ -90,7 +90,7 @@ Transfer history keeps destination token identity, precision and the actual paid
 
 ## Deploy
 
-The production alias is [stellarhyperion.vercel.app](https://stellarhyperion.vercel.app/), attached to the Vercel project `hyperion`. Set `NEXT_PUBLIC_HYPERION_API_URL=https://stellarhyperion-backend.vercel.app` in its production environment, then deploy from this repository with `vercel deploy --prod`. The app requires a Next.js server for its live bridge-fee API routes.
+The production alias is [precious-g.vercel.app](https://precious-g.vercel.app/), attached to the Vercel project `hyperion`. Set `NEXT_PUBLIC_HYPERION_API_URL=https://precious-g-backend.vercel.app` in its production environment, then deploy from this repository with `vercel deploy --prod`. The app requires a Next.js server for its live bridge-fee API routes.
 
 The backend uses a server-side PostgreSQL connection and a scheduled indexer. Database credentials and signing keys must never be included in `NEXT_PUBLIC_` variables. The checked-in deployment is testnet only. See the backend README for the scheduled indexer, optional continuous container and database configuration.
 
@@ -116,11 +116,11 @@ Verified testnet acceptance is published with actual signed transaction hashes a
 
 | Evidence                                                                                                                                              | Result                                                                                   |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| [Paid ITS acceptance](https://github.com/StellarHyperion/stellarhyperion-contracts/blob/main/deployments/evidence/2026-10-28-paid-its.json)           | Stellar USDC delivered through ITS to Ethereum Sepolia                                   |
-| [Asset conversion acceptance](https://github.com/StellarHyperion/stellarhyperion-contracts/blob/main/deployments/evidence/2026-10-29-conversion.json) | An XLM-only wallet created its USDC trustline, converted XLM and completed an ITS payout |
-| [CCTP acceptance](https://github.com/StellarHyperion/stellarhyperion-contracts/blob/main/deployments/evidence/2026-10-29-cctp.json)                   | Native-USDC payouts verified on Ethereum Sepolia, Base Sepolia and Arc Testnet           |
+| [Paid ITS acceptance](https://github.com/precious-g/precious-g-contracts/blob/main/deployments/evidence/2026-10-28-paid-its.json)           | Stellar USDC delivered through ITS to Ethereum Sepolia                                   |
+| [Asset conversion acceptance](https://github.com/precious-g/precious-g-contracts/blob/main/deployments/evidence/2026-10-29-conversion.json) | An XLM-only wallet created its USDC trustline, converted XLM and completed an ITS payout |
+| [CCTP acceptance](https://github.com/precious-g/precious-g-contracts/blob/main/deployments/evidence/2026-10-29-cctp.json)                   | Native-USDC payouts verified on Ethereum Sepolia, Base Sepolia and Arc Testnet           |
 
-The [October 29 CI run](https://github.com/StellarHyperion/stellarhyperion-frontend/actions/runs/40881695541) passed formatting, interface/contrast checks, lint, types, the production build and 54 ordinary tests. The two live suites require explicit opt-in and are skipped in normal runs. Browser verification also covered wallet errors/cancellation, saved connections, mobile layout, themes, live quotes and recorded receipt links in Chromium and Firefox.
+The [October 29 CI run](https://github.com/precious-g/precious-g/actions/runs/40881695541) passed formatting, interface/contrast checks, lint, types, the production build and 54 ordinary tests. The two live suites require explicit opt-in and are skipped in normal runs. Browser verification also covered wallet errors/cancellation, saved connections, mobile layout, themes, live quotes and recorded receipt links in Chromium and Firefox.
 
 As of October 29, 2026, `npm audit` reports zero known vulnerabilities after patching Next.js to 16.4.3 and replacing the wallet-kit bundle with direct SDKs. Adapter tests use mocked wallet responses and real locally generated signatures; browser checks cover the picker and read-only flows. These checks do not certify third-party wallets or replace signed live acceptance.
 

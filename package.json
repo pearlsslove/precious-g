@@ -7,7 +7,7 @@
   "author": "dotmantissa",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/StellarHyperion/stellarhyperion-frontend.git"
+    "url": "git+https://github.com/precious-g/precious-g.git"
   },
   "engines": {
     "node": ">=22.13"

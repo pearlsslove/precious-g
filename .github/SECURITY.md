@@ -18,7 +18,7 @@ Report vulnerabilities against the latest commit on `main`.
 
 Use GitHub private vulnerability reporting:
 
-**https://github.com/StellarHyperion/stellarhyperion-frontend/security/advisories/new**
+**https://github.com/precious-g/precious-g/security/advisories/new**
 
 Advisories remain confidential between the reporter and maintainers until a coordinated
 disclosure date is established.

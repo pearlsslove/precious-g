@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         If this issue poses a security risk, please submit a private report at
-        [GitHub Security Advisories](https://github.com/StellarHyperion/stellarhyperion-frontend/security/advisories/new) instead.
+        [GitHub Security Advisories](https://github.com/precious-g/precious-g/security/advisories/new) instead.
 
   - type: dropdown
     id: area
